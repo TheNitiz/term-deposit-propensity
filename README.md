@@ -33,6 +33,3 @@ Trained on the first 80% of records and tested on the last 20%, ROC AUC falls to
 1. `pip install -r requirements.txt`
 2. Download the data and unzip it so that `bank-additional/bank-additional-full.csv` sits next to the notebook.
 3. Open `bank_marketing.ipynb` and run all cells.
-
-## Note on AI use
-I used AI tools (Gemini and Claude) for syntax help, parts of the testing and analysis, and for cleaning up the notebook and write-up.
